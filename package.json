@@ -1,0 +1,11 @@
+{
+  "id": "deki-qr",
+  "displayName": "QR Codes",
+  "minEngine": "0.50.0",
+  "buildDefine": "DEKI_PACKAGE_QR",
+  "requires": [],
+  "features": [],
+  "dependencies": {
+    "espidf": []
+  }
+}
